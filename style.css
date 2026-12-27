@@ -143,3 +143,34 @@ body.no-anim .slogan span{animation:none;opacity:1}
 .sent.playing{background:#efeafd!important;border-radius:8px;box-shadow:inset 3px 0 0 var(--primary)}
 body.dark .sent.playing{background:#2a2348!important}
 .sent.read{opacity:.82}
+
+/* v26: climber animation synced with slogan */
+.climb{margin-top:6px;line-height:0}
+.mountain-svg{width:100%;max-width:340px;height:92px;display:block;margin:auto;overflow:visible}
+.climber{offset-path:path('M8 88 L88 28 L114 52 L148 16');offset-rotate:0deg;animation:climbUp 3s .3s ease forwards}
+@keyframes climbUp{from{offset-distance:0%}to{offset-distance:100%}}
+#flagPole,#flagCloth{opacity:0;animation:flagUp .5s ease forwards;animation-delay:3.15s;transform-origin:9px -24px}
+@keyframes flagUp{from{opacity:0;transform:scaleY(0)}to{opacity:1;transform:scaleY(1)}}
+body.no-anim .climber{animation:none;offset-distance:100%}
+body.no-anim #flagPole,body.no-anim #flagCloth{animation:none;opacity:1}
+
+/* v27: combined passages + motivational mosaic panel */
+.quote-panel{position:relative;display:block;width:100%;margin:18px 0 6px;padding:26px 20px 20px;border:0;border-radius:24px;cursor:pointer;text-align:center;color:#fff;overflow:hidden;background:linear-gradient(135deg,#6558f5,#e14b7a 55%,#d97706);box-shadow:0 14px 28px #6558f545;font-family:inherit}
+.quote-panel::before{content:"";position:absolute;inset:8px;border:2px dashed #ffffff80;border-radius:18px;pointer-events:none}
+.quote-panel::after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:#ffffff22;top:-90px;left:-50px;box-shadow:190px 150px 0 -30px #ffffff1f}
+.qp-corners{display:none}
+.qp-stars{position:relative;z-index:1;display:block;letter-spacing:8px;color:#ffd166;font-size:15px;margin-bottom:8px;animation:eyePulse 2s ease infinite}
+.qp-en{position:relative;z-index:1;display:block;font-size:19px;font-weight:800;line-height:1.5;text-shadow:0 2px 8px #0003}
+.qp-hint{position:relative;z-index:1;display:block;margin-top:10px;font-size:12px;opacity:.9}
+.qp-fa{position:relative;z-index:1;display:block;margin-top:12px;padding:10px 12px;background:#ffffff26;border-radius:14px;font-size:15px;line-height:1.9;animation:popIn .35s ease}
+.quote-panel.open{outline:3px solid #ffd166;outline-offset:2px}
+body.dark .quote-panel{box-shadow:0 14px 28px #0008}
+body.no-anim .qp-stars,body.no-anim .qp-fa{animation:none}
+
+/* v28: ad slot (free users only) */
+.ad-slot{position:relative;margin:14px 0;padding:20px 16px 14px;border:2px dashed #b9b3e8;border-radius:18px;background:repeating-linear-gradient(45deg,var(--surface),var(--surface) 14px,#f3f1ff 14px,#f3f1ff 28px);text-align:center}
+body.dark .ad-slot{background:repeating-linear-gradient(45deg,var(--surface),var(--surface) 14px,#211d38 14px,#211d38 28px);border-color:#4a4378}
+.ad-tag{position:absolute;top:-10px;right:14px;background:var(--primary);color:#fff;font-size:10px;font-weight:700;padding:2px 10px;border-radius:999px}
+.ad-body{display:flex;flex-direction:column;gap:4px;color:var(--muted);font-size:13px}
+.ad-body b{color:var(--text);font-size:15px}
+.ad-up{margin-top:12px;background:linear-gradient(135deg,var(--primary),var(--primary2));color:#fff;border:0;border-radius:999px;padding:8px 18px;font-family:inherit;font-size:13px;font-weight:700;cursor:pointer}
