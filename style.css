@@ -128,3 +128,18 @@ body.no-anim .slogan span{animation:none;opacity:1}
 .qcard{position:relative!important;flex-direction:row-reverse!important;padding-left:56px!important}
 .qcard .qnum{position:absolute!important;left:12px!important;right:auto!important;top:12px!important;order:initial!important;margin:0!important}
 .qbody{order:initial!important}
+
+/* v19: topbar OUTSIDE scroll area, always visible */
+.topbar{display:flex!important;position:sticky!important;top:0!important;z-index:200!important;background:var(--surface)!important;border-bottom:1px solid var(--line)!important;padding:10px 14px!important;align-items:center!important;justify-content:space-between!important}
+.app-shell{display:flex!important;flex-direction:column!important;height:100dvh!important}
+.main{flex:1!important;height:auto!important;min-height:0!important;overflow-y:auto!important}
+.dots-menu{position:fixed!important;top:52px!important;left:10px!important;right:auto!important}
+
+/* v20: reading progress bar under play button */
+.read-progress{display:flex;align-items:center;gap:8px;flex:1;margin:0 2px}
+.rp-track{flex:1;height:10px;background:var(--line);border-radius:999px;overflow:hidden}
+.rp-fill{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--primary),var(--primary2));border-radius:999px;transition:width .35s ease}
+.rp-label{font-size:11px;color:var(--muted);min-width:34px;text-align:right;font-weight:700}
+.sent.playing{background:#efeafd!important;border-radius:8px;box-shadow:inset 3px 0 0 var(--primary)}
+body.dark .sent.playing{background:#2a2348!important}
+.sent.read{opacity:.82}
