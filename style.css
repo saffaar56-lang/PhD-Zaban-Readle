@@ -123,3 +123,8 @@ body.no-anim .slogan span{animation:none;opacity:1}
 .qcard{direction:ltr}
 .qnum{order:2;margin-left:auto}
 .qbody{order:1;flex:1;min-width:0}
+
+/* v18 hard fix */
+.qcard{position:relative!important;flex-direction:row-reverse!important;padding-left:56px!important}
+.qcard .qnum{position:absolute!important;left:12px!important;right:auto!important;top:12px!important;order:initial!important;margin:0!important}
+.qbody{order:initial!important}
