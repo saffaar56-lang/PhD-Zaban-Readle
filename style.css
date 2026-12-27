@@ -184,3 +184,7 @@ body.dark .ad-slot{background:repeating-linear-gradient(45deg,var(--surface),var
 .exit-box p{color:var(--muted);font-size:14px;line-height:1.8;margin:0 0 18px}
 .exit-btns{display:flex;gap:10px;justify-content:center}
 .exit-btns .secondary{width:auto;padding:12px 24px}
+/* v32: options & explanations follow font-size setting */
+.opt,.quiz-options button{font-size:calc(var(--basefs)*.92)!important}
+.opt span{font-size:inherit}
+.explain{font-size:calc(var(--basefs)*.9)}
