@@ -1,0 +1,8 @@
+   [{
+     "relation": ["delegate_permission/common.handle_all_urls"],
+     "target": {
+       "namespace": "android_app",
+       "package_name": "com.azmoonyar.phdzaban",
+       "sha256_cert_fingerprints": ["7E:EE:F1:FC:F5:68:1E:16:45:0E:AE:8D:4D:ED:65:4E:44:F2:0F:85:C2:7A:0F:84:2D:10:D7:25:2A:9F:32:EF"]
+     }
+   }]
